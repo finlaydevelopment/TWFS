@@ -1,0 +1,81 @@
+.category-display-main {
+    padding: 40px 6% 40px 6%;
+    background-color: #e7e6e6;
+}
+
+.category-display-main h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(59, 59, 59);
+}
+
+.category-display {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .category-link {
+    flex: 1;
+    text-decoration: none; /* Removes underline from links */
+  }
+  
+  .category-item {
+    font-family: 'Poppins';
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    color: white;
+    font-size: 24px;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.7);
+    transition: transform 0.3s ease; /* Smooth transition for transform changes */
+  }
+  
+  .category-item:hover {
+    transform: scale(1.03); /* Slightly increase size on hover */
+  }
+  
+  /* Responsive adjustments for different screen sizes */
+  
+  /* Large Tablets and small desktops */
+  @media (max-width: 1024px) {
+    .category-item {
+      font-size: 22px; /* Slightly smaller text */
+      height: 250px; /* Slightly smaller height */
+    }
+  }
+  
+  /* Tablets */
+  @media (max-width: 800px) {
+    .category-display {
+      flex-direction: column; /* Stack items vertically */
+    }
+    .category-item {
+      height: 200px; /* Reduce height further for tablet view */
+      font-size: 20px; /* Reduce font size for clarity */
+      margin-bottom: 10px; /* Add space between items */
+    }
+  }
+  
+  /* Large Phones */
+  @media (max-width: 500px) {
+    .category-item {
+      font-size: 18px; /* Even smaller font for smaller screens */
+      height: 180px; /* Adjust height for large phones */
+    }
+  }
+  
+  /* Small Phones */
+  @media (max-width: 400px) {
+    .category-display {
+      gap: 10px; /* Reduce gap */
+    }
+    .category-item {
+      font-size: 16px; /* Smallest font size for readability on small devices */
+      height: 150px; /* Reduce height to fit small screens */
+    }
+  }

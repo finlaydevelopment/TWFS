@@ -1,0 +1,367 @@
+.announcement {
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    background: #ffcc00; /* Adjust the background color as needed */
+    padding: 10px 0;
+}
+
+.announcement p {
+    display: inline-block;
+    padding-left: 30%;
+    animation: slide 25s linear infinite;
+    font-size: 16px; /* Adjust the font size as needed */
+    margin: 0;
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+.upper-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    background-color: #6AA84F;
+    color: #ffffff;
+    height: 35px;
+}
+.upper-nav-bar-link {
+    text-decoration: none;
+    color: #ffffff;
+    display: flex;
+}
+.upper-left-nav {
+    display: flex;
+    align-items: center;
+    margin: 0 0 0 6%;
+}
+
+
+.upper-left-nav img{
+    width: 25px;
+    height: 25px;
+}
+
+.upper-left-nav span{
+    padding-left: 10px;
+}
+
+.upper-left-nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    
+}
+
+.upper-right-nav {
+    display: flex;
+    align-items: center;
+    margin: 0 6% 0 0;
+}
+
+.upper-right-nav img{
+    width: 25px;
+    height: 25px;
+}
+
+.upper-right-nav p{
+    padding-left: 10px;
+}
+
+.medium-bold {
+    font-weight: 500;
+}
+.middle-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 6% 16px 6%;
+
+    background-color: #696969 ;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.nav-menu hr {
+    color: #ffffff;
+    width: 90%;
+    margin: 0px;
+}
+
+.nav-menu hr:hover {
+    color: #696969;
+}
+
+.nav-menu li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+    margin: 0px;
+    padding: 0px;
+    cursor: pointer;
+}
+
+
+.nav-login-cart {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+
+}
+
+.nav-login-cart button {
+    width: 120px;
+    height: 40px;
+    outline: none;
+    border: none;
+    border-radius: 75px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: #5DCB53 ;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.nav-login-cart button:active {
+    
+    background-color: #408d39;
+}
+
+.nav-login-cart img {
+    width: 40px;
+    height: 40px;
+    
+}
+
+.nav-cart-count {
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -35px;
+    margin-left: -55px;
+    border-radius: 11px;
+    font-size: 11px;
+    background-color: red;
+    color: white;
+}
+
+.nav-bar-link {
+    text-decoration: none;
+    color: #ffffff;
+    transition: color 0.3s ease-in-out;
+}
+
+
+
+.nav-bar-link:hover {
+    text-decoration: none;
+    color: #5DCB53;
+    
+}
+
+.nav-dropdown{
+    display: none;
+}
+
+@media(max-width:1280px){
+    .nav-menu {  
+        gap: 20px;
+        font-size: 18px;
+    }
+    .nav-login-cart {
+        gap: 40px;
+    }
+    .nav-login-cart button {
+        width: 100px;
+    }
+    .nav-bar-link img{
+        max-width: 160px;
+    }
+}
+
+@media(max-width:1024px){
+    .nav-menu {  
+        gap: 18px;
+        font-size: 16px;
+    }
+    .nav-login-cart {
+        gap: 40px;
+    }
+    .nav-login-cart button {
+        width: 100px;
+        height: 35px;
+        border-radius: 65px;
+    }
+    .nav-bar-link img{
+        max-width: 120px;
+    }
+    .nav-login-cart img {
+        width: 35px;
+        height: 35px;
+        
+    }
+    .upper-left-nav img{
+        width: 20px;
+        height: 20px;
+    }
+    .upper-left-nav p{
+        font-size: 14px;
+    }
+    .upper-right-nav img{
+        width: 20px;
+        height: 20px;
+    }
+    .upper-right-nav p{
+        font-size: 14px;
+    }
+}
+
+@media(max-width:800px){
+    .nav-menu {  
+        display: none;
+        gap: 15px;
+        font-size: 14px;
+        position: absolute;
+        padding: 5px;
+        border-radius: 0 0 5px 5px;
+        top: 105px;
+        margin-left: 160px;
+        background-color: #696969;
+    }
+    .nav-login-cart {
+        gap: 40px;
+    }
+    .nav-login-cart button {
+        width: 70px;
+        height: 25px;
+        border-radius: 65px;
+        font-size: 15px;
+    }
+    .nav-bar-link img{
+        max-width: 100px;
+    }
+    .nav-login-cart img {
+        width: 25px;
+        height: 25px;
+        
+    }
+    .upper-left-nav img{
+        width: 15px;
+        height: 15px;
+    }
+    .upper-left-nav p{
+        font-size: 12px;
+    }
+    .upper-right-nav img{
+        width: 15px;
+        height: 15px;
+    }
+    .upper-right-nav p{
+        font-size: 12px;
+    }
+    .nav-cart-count {
+        width: 15px;
+        height: 15px;
+        margin-left: -50px;
+        font-size: 10px;
+    }
+    .upper-nav {
+        height: 25px;
+    }
+
+    .nav-dropdown{
+        display: block;
+        width: 20px;
+        height: 30px;
+    }
+
+    .nav-menu-visible{
+        display: flex;
+    }
+}
+
+@media(max-width:500px){
+    .middle-nav { 
+        padding: 12px 6% 8px 6%;
+        margin: 0;
+    }
+    .nav-menu {  
+        display: none;
+        gap: 15px;
+        font-size: 14px;
+        position: absolute;
+        top: 80px;
+        padding: 5px;
+        border-radius: 0 0 5px 5px;
+        margin-left: 50px;
+        background-color: #696969;
+    }
+    .nav-login-cart {
+        gap: 40px;
+    }
+    .nav-login-cart button {
+        width: 70px;
+        height: 25px;
+        border-radius: 65px;
+        font-size: 15px;
+    }
+    .nav-bar-link img{
+        max-width: 80px;
+    }
+    .nav-login-cart img {
+        width: 25px;
+        height: 25px;
+        
+    }
+    .upper-left-nav img{
+        width: 15px;
+        height: 15px;
+    }
+    .upper-left-nav p{
+        font-size: 12px;
+    }
+    .upper-right-nav img{
+        width: 15px;
+        height: 15px;
+    }
+    .upper-right-nav p{
+        font-size: 12px;
+    }
+    .nav-cart-count {
+        width: 15px;
+        height: 15px;
+        margin-left: -50px;
+        font-size: 10px;
+    }
+    .upper-nav {
+        height: 20px;
+    }
+
+    .nav-dropdown{
+        display: block;
+        width: 30px;
+        
+    }
+
+    .nav-menu-visible{
+        display: flex;
+    }
+}

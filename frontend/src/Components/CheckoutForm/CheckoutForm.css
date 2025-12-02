@@ -1,0 +1,54 @@
+.form-container {
+    margin: 20px 6%;
+    opacity: 0;
+    transition: opacity 0.3s ease-out;
+}
+
+
+.form-container.visible {
+    opacity: 1;
+}
+
+.checkout-layout {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.form-checkout {
+    flex: 1 1 50%; /* Form takes about 60% of the flex container */
+    display: grid;
+    grid-gap: 15px;
+    margin-right: 40px;
+}
+
+.summary-checkout {
+    flex: 1 1 40%; /* Summary takes about 40% of the flex container */
+    padding: 20px;
+    border-left: 2px solid #ccc; /* Add a subtle separator */
+    margin-left: 40px;
+    align-items: flex-end;
+    
+}
+
+.input-checkout, .butt-checkout {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.butt-checkout {
+    background-color: #6AA84F;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+.butt-checkout:hover {
+    background-color: #5C9A4F;
+}

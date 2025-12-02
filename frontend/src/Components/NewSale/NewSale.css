@@ -1,0 +1,62 @@
+.new-sales {
+    margin: 0;
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+.sale-header {
+    background-image: url('../Assets/showroombangor.jpg'); /* Using showroom image as background */
+    background-size: cover; /* Cover the entire area of the div */
+    background-position: center; /* Center the background image */
+    color: white; /* Ensure text color is white for better readability */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 15%; /* Adjust padding to ensure content is well-spaced */
+}
+
+.sale-image {
+    width: 20%; /* Adjust size as necessary */
+    /* Optional: make the image rounded */
+}
+
+.sale-info {
+    text-align: center;
+    
+    background-color: #6AA84F;
+    border-radius: 20px;
+    padding: 10px 20px 20px 20px;
+}
+
+.sale-info h1 {
+    margin-bottom: 0px;
+    font-size: 50px;
+}
+
+.sale-tagline {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.countdown {
+    display: flex;
+    font-size: 24px;
+    font-weight: bold;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.timer-box {
+    background-color: white; /* Keeping timer boxes white for contrast */
+    color: black; /* Text color for readability */
+    padding: 8px 10px;
+    border-radius: 5px; /* Rounded corners for aesthetic */
+    margin: 0 5px;
+    
+}
+
+.new-item {
+    display: flex;
+    justify-content: space-around;
+    margin: 2% 6% 0% 6%;
+    flex-wrap: wrap;
+}

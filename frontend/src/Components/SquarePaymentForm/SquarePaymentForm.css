@@ -1,0 +1,13 @@
+.squareButton {
+    background-color: #6AA84F;
+    color: white;
+    border: none;
+    padding: 8px 50px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+    font-weight: 600;
+    font-family: 'Poppins';
+    font-size: 15px;
+}
+

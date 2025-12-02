@@ -1,0 +1,101 @@
+.search-bar-container {
+    display: flex;
+    align-items: center;
+     /* Adjust based on the spacing of your navbar */
+    position: relative;
+}
+
+.search-bar-input {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 20px;
+    width: 250px; /* Adjust the width as needed */
+    font-size: 16px;
+    color: #333;
+    background-color: #fff;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+}
+
+.search-bar-input::placeholder {
+    color: #888;
+}
+
+.search-bar-input:focus {
+    box-shadow: 0 0 8px rgba(93, 203, 83, 0.5);
+    background-color: #f9f9f9;
+    border-radius: 20px 20px 0px 0px;
+}
+
+.search-results-container {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    border-radius: 0 0 8px 8px;
+    display: flex;
+    flex-direction: column; /* To ensure the items stack vertically */
+}
+
+.search-result-img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%; /* Uncomment this if you want round images */
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+
+.search-bar-container input:focus + .search-results-container {
+    display: block; /* Show results when input is focused */
+}
+
+.search-result-item {
+    display: flex;
+    align-items: center; /* This ensures the image and text align vertically */
+    padding: 10px 12px;
+    font-size: 16px;
+    color: #333;
+    text-decoration: none;
+    /* Removed the duplicate display property */
+}
+.search-result-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.search-result-item:hover {
+    background-color: #f0f0f0;
+    border-radius: 0px 0px 8px 8px;
+}
+
+@media (max-width: 1024px) {
+    .search-bar-input {
+        width: 200px;
+    }
+}
+
+@media (max-width: 800px) {
+    .search-bar-container {
+        margin-right: 10px;
+    }
+    .search-bar-input {
+        width: 150px;
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 500px) {
+    .search-bar-container {
+        flex-grow: 1;
+        margin-right: 5px;
+    }
+    .search-bar-input {
+        width: 100%; /* Make input full width on smaller screens */
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,161 @@
+.add-product {
+    margin-top: 50px;
+    background-color: rgb(137, 137, 137);
+    padding: 20px 40px;
+    border-radius: 10px;
+    height: 920px;
+    margin-left: 20%;
+    margin-bottom: 20px;
+}
+
+.add-product h2{
+  text-align: center;
+  color: white;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+#notice{
+    text-align: center;
+    color: rgb(210, 0, 0);
+    margin: 0;
+  }
+
+.addproduct-itemfield{
+    display: flex;
+    justify-content: space-between; /* Ensures children (left and right sides) are spaced out */
+}
+
+.addproduct-itemfield p {
+    color: white;
+    margin: 0 20px 5px 0;
+    border-bottom: 1px solid rgba(210, 210, 210, 0.727);
+    font-weight: 500;
+}
+
+.itemfield-left textarea{
+    font-family: "Poppins";
+    text-decoration: none;
+    border: none;
+    padding: 5px 10px 5px 10px;
+    border-radius: 3px;
+    height: 160px;
+    width: 250px;
+    resize: none;
+    overflow: hidden;
+    margin-bottom: 4px;
+}
+
+.addproduct-itemfield input{
+    font-family: "Poppins";
+    text-decoration: none;
+    border: none;
+    padding: 5px 10px 5px 10px;
+    border-radius: 3px;
+    margin: 0px 20px 10px 0;
+    width: 250px;
+}
+
+.addproduct-itemfield select{
+    text-decoration: none;
+    border: none;
+    padding: 5px 10px 5px 10px;
+    border-radius: 3px;
+    width: 270px;
+    margin-bottom: 10px;
+    font-family: "Poppins";
+}
+
+.addproduct-itemfield input:focus{
+    border: none;
+    outline-width: 0;
+}
+.addproduct-itemfield select:focus{
+    border: none;
+    outline-width: 0;
+}
+.addproduct-itemfield textarea:focus{
+    border: none;
+    outline-width: 0;
+    scrollbar-width: 0;
+}
+
+.itemfield-left img{
+    max-width: 90px;    
+    cursor: pointer;
+    padding: 5px 90px;
+}
+
+.itemfield-left img:hover{
+    background-color: #4CAF50;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.addproduct-button {
+    margin-top: 20px; /* Add space above the button */
+    padding: 15px 25px; /* Adjust padding as needed */
+    font-size: 20px; /* Adjust font size as needed */
+    color: #fff; /* Button text color */
+    background-color: #4CAF50; /* Button background color */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 200px;
+}
+
+.addproduct-button:hover {
+    background-color: #45a049; /* Darker shade for hover effect */
+}
+
+.itemfield-right input{
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.input-right {
+    max-width: 20px;
+}
+
+.checkbox-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 10px;
+}
+
+.itemfield-right label{
+    color: white;
+    margin: 0;
+}
+
+@media(max-width:800px){
+    .add-product {
+        margin: 20px 20px 20px 20px;
+        height: 1100px;
+    }
+    .addproduct-itemfield{
+        flex-direction: column;
+    }
+    .addproduct-itemfield p {
+        color: white;
+        margin: 0 20px 5px 0;
+        border-bottom: 1px solid rgba(210, 210, 210, 0.727);
+        font-weight: 500;
+    }
+    .addproduct-button {
+        margin-left: 00px;
+    }
+    
+}
+
+@media(max-width:400px){
+    .add-product {
+        
+        padding: 15px 15px;
+        
+    }
+}
